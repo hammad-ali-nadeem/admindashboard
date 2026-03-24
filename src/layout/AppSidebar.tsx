@@ -311,7 +311,7 @@ const AppSidebar: React.FC = () => {
         <Link href="/">
           {isExpanded || isHovered || isMobileOpen ? (
             <>
-              <Image
+              {/* <Image
                 className="dark:hidden"
                 src="/images/logo/logo.svg"
                 alt="Logo"
@@ -324,7 +324,13 @@ const AppSidebar: React.FC = () => {
                 alt="Logo"
                 width={150}
                 height={40}
-              />
+              /> */}
+              <span className="ml-2 text-lg font-bold text-white-800 dark:text-white/90 hidden dark:block">
+                Admin Dashboard
+              </span>
+              <span className="ml-2 text-lg font-bold text-gray-800 dark:text-white/90 dark:hidden">
+                Admin Dashboard
+              </span>
             </>
           ) : (
             <Image
